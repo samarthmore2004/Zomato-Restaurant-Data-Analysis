@@ -1,24 +1,132 @@
-# Zomato_Analysis_using_Excel_Sql_PowerBI_and_Tableau
-Zomato Restaurant Data Analysis Project This project involved analyzing Zomato restaurant data using advanced Excel functions and SQL queries, and creating interactive dashboards using Power BI and Tableau.
-The objectives of the project were:
+# Zomato Restaurant Data Analysis
 
-Building a country map table Building a calendar table using the column datekey and adding columns such as year, monthno, monthfullname, quarter(Q1,Q2,Q3,Q4), yearmonth (YYYY-MMM), weekdayno, weekdayname, financialmonth (April = FM1, May= FM2 … March = FM12), and financial quarter (quarters based on financial month) Finding the number of restaurants by city and country Analyzing restaurant opening trends by year, quarter, and month Counting restaurants by average ratings Creating buckets for average price ranges and finding out how many restaurants fall in each bucket Calculating the percentage of restaurants with table booking and online delivery options Developing charts based on cuisines, city, ratings, and other relevant parameters 
+## Project Overview
 
-The project showcases the use of Excel, SQL, and dashboard tools such as Power BI and Tableau for data analysis and visualization, and provides a valuable resource for anyone interested in learning more about these tools and techniques.
+This project focuses on analyzing Zomato restaurant data using SQL, Excel, and Power BI to uncover meaningful business insights and visualize restaurant trends. The analysis helps understand restaurant distribution, customer preferences, ratings, pricing patterns, online delivery services, and table booking availability across different locations.
 
-Excel To achieve the objectives of the Zomato Restaurant Data Analysis project, various advanced Excel functions were used, including:
+## Objectives
 
-SUMIFS and COUNTIFS functions to extract and count data based on specific criteria PivotTables and PivotCharts to summarize and analyze data Conditional formatting to highlight key insights in the data Report connections to link multiple PivotTables and charts to a single slicer, allowing for dynamic filtering of the data VLOOKUP and INDEX-MATCH functions to merge data from different tables DATE and YEAR functions to extract information from date fields
+The main objectives of this project were:
 
-SQL To extract relevant data from the Zomato dataset, SQL queries were executed using the following keywords:
+* Build a country mapping table for analysis.
+* Create a calendar table using the DateKey column.
+* Generate time-based attributes such as:
 
-SELECT to retrieve data from specific columns FROM to specify the table to retrieve data from WHERE to filter data based on specific conditions GROUP BY to group data based on specific columns ORDER BY to sort data in ascending or descending order HAVING to filter data based on aggregated values Window functions, such as ROW_NUMBER, RANK, and DENSE_RANK, to perform calculations on subsets of data Date functions, such as DATEADD, DATEDIFF, and DATEPART, to extract information from date fields and perform date calculations
+  * Year
+  * Month Number
+  * Month Name
+  * Quarter
+  * Year-Month
+  * Weekday Number
+  * Weekday Name
+  * Financial Month
+  * Financial Quarter
+* Analyze the number of restaurants by city and country.
+* Study restaurant opening trends by year, quarter, and month.
+* Evaluate restaurant ratings and performance.
+* Categorize restaurants based on average price ranges.
+* Calculate the percentage of restaurants offering:
 
-Power BI To visualize and analyze the Zomato restaurant data, Power BI was used to create interactive dashboards. The following features and functions were utilized:
+  * Online Delivery
+  * Table Booking
+* Create interactive dashboards to visualize key business metrics.
 
-Data modeling using relationships between tables and calculated columns Measures and DAX formulas to perform calculations on the data Visualizations such as tables, charts, and maps to display the data Slicers and filters to enable dynamic filtering of the data Drill-through functionality to navigate between different levels of detail in the data
+---
 
-Tableau In addition to Power BI, Tableau was also used to create interactive dashboards for the Zomato restaurant data analysis project. The following features and functions were utilized:
+## Tools & Technologies
 
-Data blending to combine data from different tables Calculated fields to perform calculations on the data Dimensions and measures to organize and analyze the data Visualizations such as maps, charts, and tables to display the data Filters and parameters to enable dynamic filtering of the data
+* SQL
+* Power BI
+* Microsoft Excel
+* Data Analysis
+* Data Visualization
+
+---
+
+## SQL Analysis
+
+SQL was used for data extraction, transformation, and analysis.
+
+Key SQL concepts applied:
+
+* SELECT
+* FROM
+* WHERE
+* GROUP BY
+* ORDER BY
+* HAVING
+* Aggregate Functions
+* Joins
+* Subqueries
+* Window Functions
+* Date Functions
+
+The analysis helped identify trends in restaurant distribution, ratings, pricing, and service availability.
+
+---
+
+## Excel Analysis
+
+Excel was used for initial data exploration and transformation.
+
+Key Excel features used:
+
+* Pivot Tables
+* Pivot Charts
+* Conditional Formatting
+* SUMIFS
+* COUNTIFS
+* VLOOKUP
+* INDEX-MATCH
+* Date Functions
+* Data Cleaning
+
+---
+
+## Power BI Dashboard
+
+An interactive Power BI dashboard was developed to visualize restaurant performance and customer trends.
+
+Dashboard Insights Include:
+
+* Restaurants by Country
+* Restaurants by City
+* Average Ratings Analysis
+* Price Range Distribution
+* Online Delivery Analysis
+* Table Booking Analysis
+* Cuisine-Based Insights
+* Restaurant Opening Trends
+
+Power BI features used:
+
+* Data Modeling
+* Relationships
+* DAX Measures
+* KPI Cards
+* Interactive Filters
+* Slicers
+* Drill-Through Analysis
+* Charts and Maps
+
+---
+
+## Key Insights
+
+* Identified cities and countries with the highest restaurant concentration.
+* Analyzed customer rating patterns across restaurants.
+* Evaluated the adoption of online delivery and table booking services.
+* Studied pricing trends and restaurant distribution across different categories.
+* Generated business insights through interactive visualizations and reporting.
+
+---
+
+## Project Outcome
+
+This project demonstrates practical skills in SQL, Excel, and Power BI for data cleaning, analysis, reporting, and dashboard development. It showcases the ability to transform raw data into actionable insights that support data-driven decision-making.
+
+## Author
+
+Samarth More
+
 
